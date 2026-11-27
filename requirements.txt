@@ -1,0 +1,9 @@
+boto3
+faiss-cpu
+langchain
+langchain-community
+sentence-transformers
+streamlit
+python-dotenv
+numpy
+pandas

@@ -1,0 +1,8 @@
+Payment Issues
+
+If a customer is charged but the order is not confirmed, 
+the payment team should verify the transaction.
+
+Failed payments are automatically reversed within 24-48 hours.
+
+For duplicate payments, customers should contact billing support.

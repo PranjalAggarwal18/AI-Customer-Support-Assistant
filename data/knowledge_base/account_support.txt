@@ -1,0 +1,7 @@
+Account Support
+
+Customers can reset passwords using the forgot password option.
+
+Accounts can be locked after multiple failed login attempts.
+
+Contact support for account verification issues.
