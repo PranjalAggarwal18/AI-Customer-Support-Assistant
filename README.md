@@ -1,4 +1,4 @@
-# 🤖 AI Customer Support Ticket Resolution Assistant
+# 🤖 AI Customer Support Assistant
 
 An AI-powered customer support ticket resolution system built using **Retrieval Augmented Generation (RAG), FAISS Vector Search, LangChain, AWS Bedrock, and Streamlit**.
 
